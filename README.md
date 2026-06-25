@@ -1,5 +1,7 @@
 # 🎰 Crave Roulette
 
+LIVE ON VERCEL: https://crave-roulette-silk.vercel.app/
+
 > Can't decide where to eat? Add your options, spin the wheel, and let fate choose.
 
 ---
